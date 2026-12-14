@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "GeoSimple — World affairs, in plain English",
+      "hasCanvas": false,
+      "bodyTextLen": 6745,
+      "bodyTextHash": "af702286823b194d637d9510bd6c72ca35583460393a22a165ea487108198945",
+      "bodyTextPrefix": "Skip to briefing GeoSimple WORLD AFFAIRS, PLAIN ENGLISH Home Reg",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "GeoSimple — World affairs, in plain English",
+      "hasCanvas": false,
+      "bodyTextLen": 6710,
+      "bodyTextHash": "43f7ed1b8bc86586919758494afeffda5d35178d55e7259f8eee73e9632cd632",
+      "bodyTextPrefix": "Skip to briefing GeoSimple Home Regions Topics Search Settings L",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
